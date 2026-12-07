@@ -1,1 +1,39 @@
-{"blocked_codes":[],"blocked_numbers":[],"channel_url":"https://www.youtube.com/@Engyusef","grades":{"g1":{"exams":[],"lessons":[],"title":"أولى ثانوي"},"g2":{"exams":[],"lessons":[],"title":"تانية ثانوي بكالوريا"},"g3":{"exams":[],"lessons":[],"title":"تالتة ثانوي بكالوريا"},"prep3":{"exams":[],"lessons":[],"title":"تالتة إعدادي"}}}
+{
+  "channel_url": "https://www.youtube.com/@Engyusef",
+  "announcement": "",
+  "blocked_codes": [],
+  "blocked_numbers": [],
+  "assigned_codes": {},
+  "grades": {
+    "g1": {
+      "title": "أولى ثانوي",
+      "lessons": [
+        { "local_file": "05-circle-geometry-q11.mp4", "title": "هندسة الدائرة — سؤال 11", "url": "PASTE_YOUTUBE_LINK_HERE" }
+      ],
+      "exams": [
+        { "title": "امتحان تجريبي — المصفوفات", "questions": [
+          { "q": "ما نوع المصفوفة التي لها صف واحد فقط؟", "choices": ["مصفوفة صف", "مصفوفة عمود", "مصفوفة مربعة", "مصفوفة صفرية"], "answer": 0 },
+          { "q": "إذا كانت أ مصفوفة على النظم ٢ × ٣، فما رتبة (نظم) مدوّرها أᵀ؟", "choices": ["٢ × ٣", "٣ × ٢", "٣ × ٣", "٢ × ٢"], "answer": 1 },
+          { "q": "ما قيمة العنصر أ٢١ في المصفوفة [[١، ٢]، [٣، ٤]]؟", "choices": ["١", "٢", "٣", "٤"], "answer": 2 }
+        ] }
+      ]
+    },
+    "g2": { "title": "تانية ثانوي بكالوريا", "lessons": [], "exams": [] },
+    "g3": {
+      "title": "تالتة ثانوي بكالوريا",
+      "lessons": [
+        { "local_file": "01-absolute-minimum-iapetus.mp4", "title": "القيمة العظمى والصغرى المطلقة — Absolute Minimum", "url": "PASTE_YOUTUBE_LINK_HERE" },
+        { "local_file": "03-critical-point-trap.mp4", "title": "النقطة الحرجة مش دايمًا قمة ولا قاع — Critical Point", "url": "PASTE_YOUTUBE_LINK_HERE" },
+        { "local_file": "04-trapezium-q19-v3.mp4", "title": "أكبر مساحة لشبه منحرف — سؤال 19", "url": "PASTE_YOUTUBE_LINK_HERE" },
+        { "local_file": "02-discriminant-q4.mp4", "title": "جذور مركبة — سؤال 4 المميز", "url": "PASTE_YOUTUBE_LINK_HERE" },
+        { "local_file": "06-roots-squares-equation.mp4", "title": "معادلة مربعات الجذور", "url": "PASTE_YOUTUBE_LINK_HERE" }
+      ],
+      "exams": []
+    },
+    "prep3": {
+      "title": "تالتة إعدادي",
+      "lessons": [ { "local_file": "07-similarity-stickman.mp4", "title": "التشابه — Similarity", "url": "PASTE_YOUTUBE_LINK_HERE" } ],
+      "exams": []
+    }
+  }
+}
