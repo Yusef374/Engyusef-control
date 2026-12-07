@@ -4,6 +4,18 @@
   "blocked_codes": [],
   "blocked_numbers": [],
   "assigned_codes": {},
+  "results": {
+    "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSfXTqu3OAgZxeLvcUoUdakETdlbN4j93yPhTRzWUma32E7uEg/formResponse",
+    "fields": {
+      "name": "entry.186193777",
+      "phone": "entry.147262115",
+      "grade": "entry.1273356322",
+      "exam": "entry.1403831374",
+      "score": "entry.113554754",
+      "percent": "entry.617971156",
+      "date": "entry.612728191"
+    }
+  },
   "grades": {
     "g1": {
       "title": "أولى ثانوي",
